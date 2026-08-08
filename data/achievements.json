@@ -1,0 +1,66 @@
+[
+  {
+    "id": "first-commit",
+    "label": "First Commit",
+    "description": "Submitted your very first proof of work.",
+    "icon": "GitCommitHorizontal",
+    "unlockedAtDay": 1,
+    "unlocked": true
+  },
+  {
+    "id": "week-one",
+    "label": "Week One Done",
+    "description": "Completed your first 7 days.",
+    "icon": "CalendarCheck",
+    "unlockedAtDay": 7,
+    "unlocked": true
+  },
+  {
+    "id": "comeback",
+    "label": "Comeback Kid",
+    "description": "Bounced back after a missed day.",
+    "icon": "RotateCcw",
+    "unlockedAtDay": 9,
+    "unlocked": true
+  },
+  {
+    "id": "double-digits",
+    "label": "Double Digits",
+    "description": "Reached a 10-day streak.",
+    "icon": "Flame",
+    "unlockedAtDay": 10,
+    "unlocked": true
+  },
+  {
+    "id": "halfway-quarter",
+    "label": "Quarter Way",
+    "description": "Completed 15 of 60 days.",
+    "icon": "Trophy",
+    "unlockedAtDay": 15,
+    "unlocked": true
+  },
+  {
+    "id": "halfway",
+    "label": "Halfway Hero",
+    "description": "Reach Day 30 of 60.",
+    "icon": "Milestone",
+    "unlockedAtDay": null,
+    "unlocked": false
+  },
+  {
+    "id": "portfolio-ready",
+    "label": "Portfolio Ready",
+    "description": "Publish your Portfolio Passport.",
+    "icon": "IdCard",
+    "unlockedAtDay": null,
+    "unlocked": false
+  },
+  {
+    "id": "finisher",
+    "label": "60-Day Finisher",
+    "description": "Complete all 60 days.",
+    "icon": "Medal",
+    "unlockedAtDay": null,
+    "unlocked": false
+  }
+]

@@ -1,0 +1,172 @@
+[
+  {
+    "day": 1,
+    "message": "Initial project scaffold",
+    "linesAdded": 77,
+    "linesRemoved": 9,
+    "filesChanged": 3,
+    "summary": "Implemented the core requirement for Day 1 and pushed a working, reviewable commit.",
+    "url": "https://github.com/devrshi/abtalks-journey/commit/26f5",
+    "timestamp": "2026-07-12T23:11:00+05:30"
+  },
+  {
+    "day": 2,
+    "message": "Add responsive hero layout",
+    "linesAdded": 94,
+    "linesRemoved": 14,
+    "filesChanged": 4,
+    "summary": "Implemented the core requirement for Day 2 and pushed a working, reviewable commit.",
+    "url": "https://github.com/devrshi/abtalks-journey/commit/4dea",
+    "timestamp": "2026-07-13T23:12:00+05:30"
+  },
+  {
+    "day": 3,
+    "message": "Extract Button and Card components",
+    "linesAdded": 111,
+    "linesRemoved": 19,
+    "filesChanged": 5,
+    "summary": "Implemented the core requirement for Day 3 and pushed a working, reviewable commit.",
+    "url": "https://github.com/devrshi/abtalks-journey/commit/74df",
+    "timestamp": "2026-07-14T23:13:00+05:30"
+  },
+  {
+    "day": 4,
+    "message": "Wire up controlled form state",
+    "linesAdded": 128,
+    "linesRemoved": 24,
+    "filesChanged": 6,
+    "summary": "Implemented the core requirement for Day 4 and pushed a working, reviewable commit.",
+    "url": "https://github.com/devrshi/abtalks-journey/commit/9bd4",
+    "timestamp": "2026-07-15T23:14:00+05:30"
+  },
+  {
+    "day": 5,
+    "message": "Add /api/tasks GET and POST routes",
+    "linesAdded": 145,
+    "linesRemoved": 29,
+    "filesChanged": 2,
+    "summary": "Implemented the core requirement for Day 5 and pushed a working, reviewable commit.",
+    "url": "https://github.com/devrshi/abtalks-journey/commit/c2c9",
+    "timestamp": "2026-07-16T23:15:00+05:30"
+  },
+  {
+    "day": 6,
+    "message": "Fetch and render task list",
+    "linesAdded": 162,
+    "linesRemoved": 4,
+    "filesChanged": 3,
+    "summary": "Implemented the core requirement for Day 6 and pushed a working, reviewable commit.",
+    "url": "https://github.com/devrshi/abtalks-journey/commit/e9be",
+    "timestamp": "2026-07-17T23:10:00+05:30"
+  },
+  {
+    "day": 7,
+    "message": "Design users/tasks schema + seed",
+    "linesAdded": 179,
+    "linesRemoved": 9,
+    "filesChanged": 4,
+    "summary": "Implemented the core requirement for Day 7 and pushed a working, reviewable commit.",
+    "url": "https://github.com/devrshi/abtalks-journey/commit/110b3",
+    "timestamp": "2026-07-18T23:11:00+05:30"
+  },
+  {
+    "day": 9,
+    "message": "Implement full CRUD for tasks",
+    "linesAdded": 73,
+    "linesRemoved": 19,
+    "filesChanged": 6,
+    "summary": "Implemented the core requirement for Day 9 and pushed a working, reviewable commit.",
+    "url": "https://github.com/devrshi/abtalks-journey/commit/15e9d",
+    "timestamp": "2026-07-20T23:13:00+05:30"
+  },
+  {
+    "day": 10,
+    "message": "Add inline form validation",
+    "linesAdded": 90,
+    "linesRemoved": 24,
+    "filesChanged": 2,
+    "summary": "Implemented the core requirement for Day 10 and pushed a working, reviewable commit.",
+    "url": "https://github.com/devrshi/abtalks-journey/commit/18592",
+    "timestamp": "2026-07-21T23:14:00+05:30"
+  },
+  {
+    "day": 11,
+    "message": "Implement JWT authentication",
+    "linesAdded": 107,
+    "linesRemoved": 29,
+    "filesChanged": 3,
+    "summary": "Implemented the core requirement for Day 11 and pushed a working, reviewable commit.",
+    "url": "https://github.com/devrshi/abtalks-journey/commit/1ac87",
+    "timestamp": "2026-07-22T23:15:00+05:30"
+  },
+  {
+    "day": 12,
+    "message": "Implemented JWT Authentication",
+    "linesAdded": 128,
+    "linesRemoved": 4,
+    "filesChanged": 3,
+    "summary": "Auth module: login, signup, logout, and a JWT-based session layer.",
+    "url": "https://github.com/devrshi/abtalks-journey/commit/1d37c",
+    "timestamp": "2026-07-23T23:10:00+05:30"
+  },
+  {
+    "day": 13,
+    "message": "Add avatar upload endpoint",
+    "linesAdded": 141,
+    "linesRemoved": 9,
+    "filesChanged": 5,
+    "summary": "Implemented the core requirement for Day 13 and pushed a working, reviewable commit.",
+    "url": "https://github.com/devrshi/abtalks-journey/commit/1fa71",
+    "timestamp": "2026-07-24T23:11:00+05:30"
+  },
+  {
+    "day": 14,
+    "message": "Add debounced search + track filter",
+    "linesAdded": 158,
+    "linesRemoved": 14,
+    "filesChanged": 6,
+    "summary": "Implemented the core requirement for Day 14 and pushed a working, reviewable commit.",
+    "url": "https://github.com/devrshi/abtalks-journey/commit/22166",
+    "timestamp": "2026-07-25T23:12:00+05:30"
+  },
+  {
+    "day": 15,
+    "message": "Add pagination to task list",
+    "linesAdded": 175,
+    "linesRemoved": 19,
+    "filesChanged": 2,
+    "summary": "Implemented the core requirement for Day 15 and pushed a working, reviewable commit.",
+    "url": "https://github.com/devrshi/abtalks-journey/commit/2485b",
+    "timestamp": "2026-07-26T23:13:00+05:30"
+  },
+  {
+    "day": 16,
+    "message": "Make data table responsive",
+    "linesAdded": 192,
+    "linesRemoved": 24,
+    "filesChanged": 3,
+    "summary": "Implemented the core requirement for Day 16 and pushed a working, reviewable commit.",
+    "url": "https://github.com/devrshi/abtalks-journey/commit/26f50",
+    "timestamp": "2026-07-27T23:14:00+05:30"
+  },
+  {
+    "day": 17,
+    "message": "Add persisted dark mode toggle",
+    "linesAdded": 69,
+    "linesRemoved": 29,
+    "filesChanged": 4,
+    "summary": "Implemented the core requirement for Day 17 and pushed a working, reviewable commit.",
+    "url": "https://github.com/devrshi/abtalks-journey/commit/29645",
+    "timestamp": "2026-07-28T23:15:00+05:30"
+  },
+  {
+    "day": 18,
+    "message": "Wire up toast notification system",
+    "linesAdded": 86,
+    "linesRemoved": 4,
+    "filesChanged": 5,
+    "summary": "Implemented the core requirement for Day 18 and pushed a working, reviewable commit.",
+    "url": "https://github.com/devrshi/abtalks-journey/commit/2bd3a",
+    "timestamp": "2026-07-29T23:10:00+05:30"
+  }
+]

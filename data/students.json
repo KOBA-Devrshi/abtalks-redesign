@@ -1,0 +1,31 @@
+{
+  "username": "devrshi",
+  "name": "Devrshi Rane",
+  "avatarInitials": "DR",
+  "track": "Full Stack Web Development",
+  "bio": "Third-year engineering student building in public for 60 days. Currently deep in auth systems, APIs, and shipping something small every night.",
+  "skills": [
+    "React",
+    "Node.js",
+    "TypeScript",
+    "PostgreSQL",
+    "System Design"
+  ],
+  "techStack": [
+    "Next.js",
+    "TailwindCSS",
+    "Express",
+    "MongoDB",
+    "Docker",
+    "Git"
+  ],
+  "joinedDay": 1,
+  "currentStreak": 18,
+  "longestStreak": 18,
+  "totalDaysCompleted": 17,
+  "totalCommits": 18,
+  "totalPosts": 16,
+  "xp": 720,
+  "portfolioScore": 82,
+  "resumeUrl": "/resume-devrshi.pdf"
+}

@@ -1,0 +1,1457 @@
+[
+  {
+    "day": 1,
+    "title": "Environment & Git Setup",
+    "category": "Foundations",
+    "difficulty": "Easy",
+    "estimatedTime": "1 hr",
+    "xp": 25,
+    "brief": "Set up your dev environment, initialize a Git repo, and push your first commit.",
+    "requirements": [
+      "Install Node.js & Git",
+      "Create a GitHub repo",
+      "Push an initial commit",
+      "Write a README"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-1",
+      "docs": "https://abtalks.dev/docs/day-1",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 2,
+    "title": "Build a Responsive Landing Page",
+    "category": "Frontend",
+    "difficulty": "Easy",
+    "estimatedTime": "1 hr",
+    "xp": 25,
+    "brief": "Ship a single responsive landing page using semantic HTML and flexbox/grid.",
+    "requirements": [
+      "Hero section",
+      "Mobile-first layout",
+      "One CTA button",
+      "Deploy to a static host"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-2",
+      "docs": "https://abtalks.dev/docs/day-2",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 3,
+    "title": "Component-Driven UI",
+    "category": "Frontend",
+    "difficulty": "Easy",
+    "estimatedTime": "1 hr",
+    "xp": 25,
+    "brief": "Break your landing page into reusable components.",
+    "requirements": [
+      "3+ reusable components",
+      "Props-driven variants",
+      "No duplicated markup"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-3",
+      "docs": "https://abtalks.dev/docs/day-3",
+      "starterCode": "https://github.com/abtalks/starters/day-3",
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 4,
+    "title": "State Management Basics",
+    "category": "Frontend",
+    "difficulty": "Medium",
+    "estimatedTime": "2 hrs",
+    "xp": 40,
+    "brief": "Add interactivity with local component state.",
+    "requirements": [
+      "useState-driven counter or form",
+      "Controlled inputs",
+      "Basic validation"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-4",
+      "docs": "https://abtalks.dev/docs/day-4",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 5,
+    "title": "REST API Fundamentals",
+    "category": "Backend",
+    "difficulty": "Medium",
+    "estimatedTime": "2 hrs",
+    "xp": 40,
+    "brief": "Stand up a minimal REST API with two endpoints.",
+    "requirements": [
+      "GET endpoint",
+      "POST endpoint",
+      "JSON responses",
+      "Basic error handling"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-5",
+      "docs": "https://abtalks.dev/docs/day-5",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 6,
+    "title": "Connect Frontend to API",
+    "category": "Full Stack",
+    "difficulty": "Medium",
+    "estimatedTime": "2 hrs",
+    "xp": 40,
+    "brief": "Fetch data from your API and render it in the UI.",
+    "requirements": [
+      "fetch/axios call",
+      "Loading state",
+      "Error state",
+      "Empty state"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-6",
+      "docs": "https://abtalks.dev/docs/day-6",
+      "starterCode": "https://github.com/abtalks/starters/day-6",
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 7,
+    "title": "Database Schema Design",
+    "category": "Backend",
+    "difficulty": "Medium",
+    "estimatedTime": "2 hrs",
+    "xp": 40,
+    "brief": "Design and implement a normalized schema for your project domain.",
+    "requirements": [
+      "ER diagram",
+      "At least 3 related tables",
+      "Seed script"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-7",
+      "docs": "https://abtalks.dev/docs/day-7",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 8,
+    "title": "CRUD Operations",
+    "category": "Backend",
+    "difficulty": "Medium",
+    "estimatedTime": "2 hrs",
+    "xp": 40,
+    "brief": "Implement full create, read, update, delete for one resource.",
+    "requirements": [
+      "Create",
+      "Read (list + detail)",
+      "Update",
+      "Delete"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-8",
+      "docs": "https://abtalks.dev/docs/day-8",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 9,
+    "title": "Form Validation & UX",
+    "category": "Frontend",
+    "difficulty": "Easy",
+    "estimatedTime": "1 hr",
+    "xp": 25,
+    "brief": "Add real-time validation and helpful error messaging to a form.",
+    "requirements": [
+      "Inline validation",
+      "Disabled submit until valid",
+      "Accessible error text"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-9",
+      "docs": "https://abtalks.dev/docs/day-9",
+      "starterCode": "https://github.com/abtalks/starters/day-9",
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 10,
+    "title": "Authentication System",
+    "category": "Full Stack",
+    "difficulty": "Medium",
+    "estimatedTime": "2 hrs",
+    "xp": 40,
+    "brief": "Build login, signup, and logout flows.",
+    "requirements": [
+      "Login",
+      "Signup",
+      "Logout"
+    ],
+    "bonus": "Bonus: add JWT-based session handling",
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-10",
+      "docs": "https://abtalks.dev/docs/day-10",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 11,
+    "title": "Protected Routes",
+    "category": "Full Stack",
+    "difficulty": "Medium",
+    "estimatedTime": "2 hrs",
+    "xp": 40,
+    "brief": "Restrict certain pages to authenticated users only.",
+    "requirements": [
+      "Auth guard/middleware",
+      "Redirect on unauthorized access",
+      "Persisted session"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-11",
+      "docs": "https://abtalks.dev/docs/day-11",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 12,
+    "title": "Authentication System",
+    "category": "Full Stack",
+    "difficulty": "Medium",
+    "estimatedTime": "2 hrs",
+    "xp": 40,
+    "brief": "Build a working authentication flow for your project — a student should be able to create an account, log in, and log out.",
+    "requirements": [
+      "Login",
+      "Signup",
+      "Logout"
+    ],
+    "bonus": "Bonus: add JWT-based session handling",
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-12",
+      "docs": "https://abtalks.dev/docs/day-12",
+      "starterCode": "https://github.com/abtalks/starters/day-12",
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 13,
+    "title": "Search & Filtering",
+    "category": "Full Stack",
+    "difficulty": "Medium",
+    "estimatedTime": "2 hrs",
+    "xp": 40,
+    "brief": "Add search and filter controls over a list view.",
+    "requirements": [
+      "Debounced search input",
+      "At least one filter",
+      "Empty-results state"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-13",
+      "docs": "https://abtalks.dev/docs/day-13",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 14,
+    "title": "Pagination",
+    "category": "Full Stack",
+    "difficulty": "Easy",
+    "estimatedTime": "1 hr",
+    "xp": 25,
+    "brief": "Paginate a long list of records from the API.",
+    "requirements": [
+      "Page controls",
+      "Server-side or client-side paging",
+      "Loading indicator"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-14",
+      "docs": "https://abtalks.dev/docs/day-14",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 15,
+    "title": "Responsive Data Tables",
+    "category": "Frontend",
+    "difficulty": "Medium",
+    "estimatedTime": "2 hrs",
+    "xp": 40,
+    "brief": "Build a data table that degrades gracefully on mobile.",
+    "requirements": [
+      "Sortable columns",
+      "Mobile card fallback",
+      "Sticky header"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-15",
+      "docs": "https://abtalks.dev/docs/day-15",
+      "starterCode": "https://github.com/abtalks/starters/day-15",
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 16,
+    "title": "Dark Mode Toggle",
+    "category": "Frontend",
+    "difficulty": "Medium",
+    "estimatedTime": "2 hrs",
+    "xp": 40,
+    "brief": "Implement a persisted light/dark theme toggle.",
+    "requirements": [
+      "Toggle control",
+      "Persisted preference",
+      "No flash of wrong theme"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-16",
+      "docs": "https://abtalks.dev/docs/day-16",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 17,
+    "title": "Notifications System",
+    "category": "Full Stack",
+    "difficulty": "Medium",
+    "estimatedTime": "2 hrs",
+    "xp": 40,
+    "brief": "Add toast notifications for key user actions.",
+    "requirements": [
+      "Success toast",
+      "Error toast",
+      "Auto-dismiss"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-17",
+      "docs": "https://abtalks.dev/docs/day-17",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 18,
+    "title": "Testing Fundamentals",
+    "category": "Quality",
+    "difficulty": "Medium",
+    "estimatedTime": "2 hrs",
+    "xp": 40,
+    "brief": "Write unit tests for your core business logic.",
+    "requirements": [
+      "3+ unit tests",
+      "One edge case test",
+      "Test script in package.json"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-18",
+      "docs": "https://abtalks.dev/docs/day-18",
+      "starterCode": "https://github.com/abtalks/starters/day-18",
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 19,
+    "title": "API Rate Limiting",
+    "category": "Backend",
+    "difficulty": "Medium",
+    "estimatedTime": "2 hrs",
+    "xp": 40,
+    "brief": "Add basic rate limiting middleware to protect an endpoint.",
+    "requirements": [
+      "Per-IP limit",
+      "429 response on breach",
+      "Configurable window"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-19",
+      "docs": "https://abtalks.dev/docs/day-19",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 20,
+    "title": "Caching Strategy",
+    "category": "Backend",
+    "difficulty": "Medium",
+    "estimatedTime": "2 hrs",
+    "xp": 40,
+    "brief": "Introduce a caching layer for a slow endpoint.",
+    "requirements": [
+      "Cache read path",
+      "Cache invalidation",
+      "Measured latency improvement"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-20",
+      "docs": "https://abtalks.dev/docs/day-20",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 21,
+    "title": "WebSocket Live Updates",
+    "category": "Foundations",
+    "difficulty": "Medium",
+    "estimatedTime": "2 hrs",
+    "xp": 40,
+    "brief": "Set up your dev environment, initialize a Git repo, and push your first commit.",
+    "requirements": [
+      "Install Node.js & Git",
+      "Create a GitHub repo",
+      "Push an initial commit",
+      "Write a README"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-21",
+      "docs": "https://abtalks.dev/docs/day-21",
+      "starterCode": "https://github.com/abtalks/starters/day-21",
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 22,
+    "title": "Dockerize Your App",
+    "category": "Frontend",
+    "difficulty": "Medium",
+    "estimatedTime": "2 hrs",
+    "xp": 40,
+    "brief": "Ship a single responsive landing page using semantic HTML and flexbox/grid.",
+    "requirements": [
+      "Hero section",
+      "Mobile-first layout",
+      "One CTA button",
+      "Deploy to a static host"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-22",
+      "docs": "https://abtalks.dev/docs/day-22",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 23,
+    "title": "CI Pipeline Setup",
+    "category": "Frontend",
+    "difficulty": "Medium",
+    "estimatedTime": "2 hrs",
+    "xp": 40,
+    "brief": "Break your landing page into reusable components.",
+    "requirements": [
+      "3+ reusable components",
+      "Props-driven variants",
+      "No duplicated markup"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-23",
+      "docs": "https://abtalks.dev/docs/day-23",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 24,
+    "title": "Error Boundary & Logging",
+    "category": "Frontend",
+    "difficulty": "Medium",
+    "estimatedTime": "2 hrs",
+    "xp": 40,
+    "brief": "Add interactivity with local component state.",
+    "requirements": [
+      "useState-driven counter or form",
+      "Controlled inputs",
+      "Basic validation"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-24",
+      "docs": "https://abtalks.dev/docs/day-24",
+      "starterCode": "https://github.com/abtalks/starters/day-24",
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 25,
+    "title": "Accessibility Pass",
+    "category": "Backend",
+    "difficulty": "Medium",
+    "estimatedTime": "2 hrs",
+    "xp": 40,
+    "brief": "Stand up a minimal REST API with two endpoints.",
+    "requirements": [
+      "GET endpoint",
+      "POST endpoint",
+      "JSON responses",
+      "Basic error handling"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-25",
+      "docs": "https://abtalks.dev/docs/day-25",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 26,
+    "title": "Performance Audit",
+    "category": "Full Stack",
+    "difficulty": "Medium",
+    "estimatedTime": "2 hrs",
+    "xp": 40,
+    "brief": "Fetch data from your API and render it in the UI.",
+    "requirements": [
+      "fetch/axios call",
+      "Loading state",
+      "Error state",
+      "Empty state"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-26",
+      "docs": "https://abtalks.dev/docs/day-26",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 27,
+    "title": "SEO Basics",
+    "category": "Backend",
+    "difficulty": "Medium",
+    "estimatedTime": "2 hrs",
+    "xp": 40,
+    "brief": "Design and implement a normalized schema for your project domain.",
+    "requirements": [
+      "ER diagram",
+      "At least 3 related tables",
+      "Seed script"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-27",
+      "docs": "https://abtalks.dev/docs/day-27",
+      "starterCode": "https://github.com/abtalks/starters/day-27",
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 28,
+    "title": "Email Notifications",
+    "category": "Backend",
+    "difficulty": "Medium",
+    "estimatedTime": "2 hrs",
+    "xp": 40,
+    "brief": "Implement full create, read, update, delete for one resource.",
+    "requirements": [
+      "Create",
+      "Read (list + detail)",
+      "Update",
+      "Delete"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-28",
+      "docs": "https://abtalks.dev/docs/day-28",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 29,
+    "title": "Payment Integration (Mock)",
+    "category": "Frontend",
+    "difficulty": "Medium",
+    "estimatedTime": "2 hrs",
+    "xp": 40,
+    "brief": "Add real-time validation and helpful error messaging to a form.",
+    "requirements": [
+      "Inline validation",
+      "Disabled submit until valid",
+      "Accessible error text"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-29",
+      "docs": "https://abtalks.dev/docs/day-29",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 30,
+    "title": "Admin-Only Views",
+    "category": "Full Stack",
+    "difficulty": "Medium",
+    "estimatedTime": "2 hrs",
+    "xp": 40,
+    "brief": "Build login, signup, and logout flows.",
+    "requirements": [
+      "Login",
+      "Signup",
+      "Logout"
+    ],
+    "bonus": "Bonus: add JWT-based session handling",
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-30",
+      "docs": "https://abtalks.dev/docs/day-30",
+      "starterCode": "https://github.com/abtalks/starters/day-30",
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 31,
+    "title": "Role-Based Access Control",
+    "category": "Full Stack",
+    "difficulty": "Medium",
+    "estimatedTime": "2 hrs",
+    "xp": 40,
+    "brief": "Restrict certain pages to authenticated users only.",
+    "requirements": [
+      "Auth guard/middleware",
+      "Redirect on unauthorized access",
+      "Persisted session"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-31",
+      "docs": "https://abtalks.dev/docs/day-31",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 32,
+    "title": "Data Export (CSV)",
+    "category": "Backend",
+    "difficulty": "Medium",
+    "estimatedTime": "2 hrs",
+    "xp": 40,
+    "brief": "Allow users to upload and preview an image.",
+    "requirements": [
+      "Upload endpoint",
+      "Client-side preview",
+      "File size/type validation"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-32",
+      "docs": "https://abtalks.dev/docs/day-32",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 33,
+    "title": "Infinite Scroll",
+    "category": "Full Stack",
+    "difficulty": "Medium",
+    "estimatedTime": "2 hrs",
+    "xp": 40,
+    "brief": "Add search and filter controls over a list view.",
+    "requirements": [
+      "Debounced search input",
+      "At least one filter",
+      "Empty-results state"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-33",
+      "docs": "https://abtalks.dev/docs/day-33",
+      "starterCode": "https://github.com/abtalks/starters/day-33",
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 34,
+    "title": "Drag & Drop UI",
+    "category": "Full Stack",
+    "difficulty": "Medium",
+    "estimatedTime": "2 hrs",
+    "xp": 40,
+    "brief": "Paginate a long list of records from the API.",
+    "requirements": [
+      "Page controls",
+      "Server-side or client-side paging",
+      "Loading indicator"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-34",
+      "docs": "https://abtalks.dev/docs/day-34",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 35,
+    "title": "Animations with Motion",
+    "category": "Frontend",
+    "difficulty": "Medium",
+    "estimatedTime": "2 hrs",
+    "xp": 40,
+    "brief": "Build a data table that degrades gracefully on mobile.",
+    "requirements": [
+      "Sortable columns",
+      "Mobile card fallback",
+      "Sticky header"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-35",
+      "docs": "https://abtalks.dev/docs/day-35",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 36,
+    "title": "Multi-step Form Wizard",
+    "category": "Frontend",
+    "difficulty": "Medium",
+    "estimatedTime": "2 hrs",
+    "xp": 40,
+    "brief": "Implement a persisted light/dark theme toggle.",
+    "requirements": [
+      "Toggle control",
+      "Persisted preference",
+      "No flash of wrong theme"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-36",
+      "docs": "https://abtalks.dev/docs/day-36",
+      "starterCode": "https://github.com/abtalks/starters/day-36",
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 37,
+    "title": "Webhooks",
+    "category": "Full Stack",
+    "difficulty": "Medium",
+    "estimatedTime": "2 hrs",
+    "xp": 40,
+    "brief": "Add toast notifications for key user actions.",
+    "requirements": [
+      "Success toast",
+      "Error toast",
+      "Auto-dismiss"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-37",
+      "docs": "https://abtalks.dev/docs/day-37",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 38,
+    "title": "Background Jobs",
+    "category": "Quality",
+    "difficulty": "Medium",
+    "estimatedTime": "2 hrs",
+    "xp": 40,
+    "brief": "Write unit tests for your core business logic.",
+    "requirements": [
+      "3+ unit tests",
+      "One edge case test",
+      "Test script in package.json"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-38",
+      "docs": "https://abtalks.dev/docs/day-38",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 39,
+    "title": "Rate-Limited Login Attempts",
+    "category": "Backend",
+    "difficulty": "Medium",
+    "estimatedTime": "2 hrs",
+    "xp": 40,
+    "brief": "Add basic rate limiting middleware to protect an endpoint.",
+    "requirements": [
+      "Per-IP limit",
+      "429 response on breach",
+      "Configurable window"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-39",
+      "docs": "https://abtalks.dev/docs/day-39",
+      "starterCode": "https://github.com/abtalks/starters/day-39",
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 40,
+    "title": "Audit Logging",
+    "category": "Backend",
+    "difficulty": "Medium",
+    "estimatedTime": "2 hrs",
+    "xp": 40,
+    "brief": "Introduce a caching layer for a slow endpoint.",
+    "requirements": [
+      "Cache read path",
+      "Cache invalidation",
+      "Measured latency improvement"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-40",
+      "docs": "https://abtalks.dev/docs/day-40",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 41,
+    "title": "Feature Flags",
+    "category": "Foundations",
+    "difficulty": "Hard",
+    "estimatedTime": "3 hrs",
+    "xp": 60,
+    "brief": "Set up your dev environment, initialize a Git repo, and push your first commit.",
+    "requirements": [
+      "Install Node.js & Git",
+      "Create a GitHub repo",
+      "Push an initial commit",
+      "Write a README"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-41",
+      "docs": "https://abtalks.dev/docs/day-41",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 42,
+    "title": "A/B Test Harness",
+    "category": "Frontend",
+    "difficulty": "Hard",
+    "estimatedTime": "3 hrs",
+    "xp": 60,
+    "brief": "Ship a single responsive landing page using semantic HTML and flexbox/grid.",
+    "requirements": [
+      "Hero section",
+      "Mobile-first layout",
+      "One CTA button",
+      "Deploy to a static host"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-42",
+      "docs": "https://abtalks.dev/docs/day-42",
+      "starterCode": "https://github.com/abtalks/starters/day-42",
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 43,
+    "title": "GraphQL Basics",
+    "category": "Frontend",
+    "difficulty": "Hard",
+    "estimatedTime": "3 hrs",
+    "xp": 60,
+    "brief": "Break your landing page into reusable components.",
+    "requirements": [
+      "3+ reusable components",
+      "Props-driven variants",
+      "No duplicated markup"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-43",
+      "docs": "https://abtalks.dev/docs/day-43",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 44,
+    "title": "Microservice Split",
+    "category": "Frontend",
+    "difficulty": "Hard",
+    "estimatedTime": "3 hrs",
+    "xp": 60,
+    "brief": "Add interactivity with local component state.",
+    "requirements": [
+      "useState-driven counter or form",
+      "Controlled inputs",
+      "Basic validation"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-44",
+      "docs": "https://abtalks.dev/docs/day-44",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 45,
+    "title": "Load Testing",
+    "category": "Backend",
+    "difficulty": "Hard",
+    "estimatedTime": "3 hrs",
+    "xp": 60,
+    "brief": "Stand up a minimal REST API with two endpoints.",
+    "requirements": [
+      "GET endpoint",
+      "POST endpoint",
+      "JSON responses",
+      "Basic error handling"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-45",
+      "docs": "https://abtalks.dev/docs/day-45",
+      "starterCode": "https://github.com/abtalks/starters/day-45",
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 46,
+    "title": "Security Headers Audit",
+    "category": "Full Stack",
+    "difficulty": "Hard",
+    "estimatedTime": "3 hrs",
+    "xp": 60,
+    "brief": "Fetch data from your API and render it in the UI.",
+    "requirements": [
+      "fetch/axios call",
+      "Loading state",
+      "Error state",
+      "Empty state"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-46",
+      "docs": "https://abtalks.dev/docs/day-46",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 47,
+    "title": "Refactor Sprint",
+    "category": "Backend",
+    "difficulty": "Hard",
+    "estimatedTime": "3 hrs",
+    "xp": 60,
+    "brief": "Design and implement a normalized schema for your project domain.",
+    "requirements": [
+      "ER diagram",
+      "At least 3 related tables",
+      "Seed script"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-47",
+      "docs": "https://abtalks.dev/docs/day-47",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 48,
+    "title": "Documentation Day",
+    "category": "Backend",
+    "difficulty": "Hard",
+    "estimatedTime": "3 hrs",
+    "xp": 60,
+    "brief": "Implement full create, read, update, delete for one resource.",
+    "requirements": [
+      "Create",
+      "Read (list + detail)",
+      "Update",
+      "Delete"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-48",
+      "docs": "https://abtalks.dev/docs/day-48",
+      "starterCode": "https://github.com/abtalks/starters/day-48",
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 49,
+    "title": "Open Source Contribution",
+    "category": "Frontend",
+    "difficulty": "Hard",
+    "estimatedTime": "3 hrs",
+    "xp": 60,
+    "brief": "Add real-time validation and helpful error messaging to a form.",
+    "requirements": [
+      "Inline validation",
+      "Disabled submit until valid",
+      "Accessible error text"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-49",
+      "docs": "https://abtalks.dev/docs/day-49",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 50,
+    "title": "Capstone Planning",
+    "category": "Full Stack",
+    "difficulty": "Hard",
+    "estimatedTime": "3 hrs",
+    "xp": 60,
+    "brief": "Build login, signup, and logout flows.",
+    "requirements": [
+      "Login",
+      "Signup",
+      "Logout"
+    ],
+    "bonus": "Bonus: add JWT-based session handling",
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-50",
+      "docs": "https://abtalks.dev/docs/day-50",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 51,
+    "title": "Capstone: Core Build",
+    "category": "Full Stack",
+    "difficulty": "Hard",
+    "estimatedTime": "3 hrs",
+    "xp": 60,
+    "brief": "Restrict certain pages to authenticated users only.",
+    "requirements": [
+      "Auth guard/middleware",
+      "Redirect on unauthorized access",
+      "Persisted session"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-51",
+      "docs": "https://abtalks.dev/docs/day-51",
+      "starterCode": "https://github.com/abtalks/starters/day-51",
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 52,
+    "title": "Capstone: Polish",
+    "category": "Backend",
+    "difficulty": "Hard",
+    "estimatedTime": "3 hrs",
+    "xp": 60,
+    "brief": "Allow users to upload and preview an image.",
+    "requirements": [
+      "Upload endpoint",
+      "Client-side preview",
+      "File size/type validation"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-52",
+      "docs": "https://abtalks.dev/docs/day-52",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 53,
+    "title": "Capstone: Testing",
+    "category": "Full Stack",
+    "difficulty": "Hard",
+    "estimatedTime": "3 hrs",
+    "xp": 60,
+    "brief": "Add search and filter controls over a list view.",
+    "requirements": [
+      "Debounced search input",
+      "At least one filter",
+      "Empty-results state"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-53",
+      "docs": "https://abtalks.dev/docs/day-53",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 54,
+    "title": "Capstone: Deploy",
+    "category": "Full Stack",
+    "difficulty": "Hard",
+    "estimatedTime": "3 hrs",
+    "xp": 60,
+    "brief": "Paginate a long list of records from the API.",
+    "requirements": [
+      "Page controls",
+      "Server-side or client-side paging",
+      "Loading indicator"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-54",
+      "docs": "https://abtalks.dev/docs/day-54",
+      "starterCode": "https://github.com/abtalks/starters/day-54",
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 55,
+    "title": "Mock Interview Prep",
+    "category": "Frontend",
+    "difficulty": "Hard",
+    "estimatedTime": "3 hrs",
+    "xp": 60,
+    "brief": "Build a data table that degrades gracefully on mobile.",
+    "requirements": [
+      "Sortable columns",
+      "Mobile card fallback",
+      "Sticky header"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-55",
+      "docs": "https://abtalks.dev/docs/day-55",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 56,
+    "title": "Resume Project Writeup",
+    "category": "Frontend",
+    "difficulty": "Hard",
+    "estimatedTime": "3 hrs",
+    "xp": 60,
+    "brief": "Implement a persisted light/dark theme toggle.",
+    "requirements": [
+      "Toggle control",
+      "Persisted preference",
+      "No flash of wrong theme"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-56",
+      "docs": "https://abtalks.dev/docs/day-56",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 57,
+    "title": "Portfolio Site Polish",
+    "category": "Full Stack",
+    "difficulty": "Hard",
+    "estimatedTime": "3 hrs",
+    "xp": 60,
+    "brief": "Add toast notifications for key user actions.",
+    "requirements": [
+      "Success toast",
+      "Error toast",
+      "Auto-dismiss"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-57",
+      "docs": "https://abtalks.dev/docs/day-57",
+      "starterCode": "https://github.com/abtalks/starters/day-57",
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 58,
+    "title": "LinkedIn Profile Audit",
+    "category": "Quality",
+    "difficulty": "Hard",
+    "estimatedTime": "3 hrs",
+    "xp": 60,
+    "brief": "Write unit tests for your core business logic.",
+    "requirements": [
+      "3+ unit tests",
+      "One edge case test",
+      "Test script in package.json"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-58",
+      "docs": "https://abtalks.dev/docs/day-58",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 59,
+    "title": "System Design Case Study",
+    "category": "Backend",
+    "difficulty": "Hard",
+    "estimatedTime": "3 hrs",
+    "xp": 60,
+    "brief": "Add basic rate limiting middleware to protect an endpoint.",
+    "requirements": [
+      "Per-IP limit",
+      "429 response on breach",
+      "Configurable window"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-59",
+      "docs": "https://abtalks.dev/docs/day-59",
+      "starterCode": null,
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  },
+  {
+    "day": 60,
+    "title": "Final Demo Day",
+    "category": "Backend",
+    "difficulty": "Hard",
+    "estimatedTime": "3 hrs",
+    "xp": 60,
+    "brief": "Introduce a caching layer for a slow endpoint.",
+    "requirements": [
+      "Cache read path",
+      "Cache invalidation",
+      "Measured latency improvement"
+    ],
+    "bonus": null,
+    "resources": {
+      "video": "https://abtalks.dev/lessons/day-60",
+      "docs": "https://abtalks.dev/docs/day-60",
+      "starterCode": "https://github.com/abtalks/starters/day-60",
+      "hints": [
+        "Break the task into the smallest shippable piece first.",
+        "Commit early — even a scaffold counts as progress."
+      ]
+    }
+  }
+]
